@@ -190,8 +190,8 @@
 
   const out = $('out'), cmd = $('cmd'), wait = ms => new Promise(r => setTimeout(r, still ? 0 : ms));
   function say(line, cls) { const p = document.createElement('p'); p.textContent = line; if (cls) p.className = cls; out.append(p); while (out.children.length > 80) out.firstChild.remove(); out.scrollTop = out.scrollHeight; }
-  const PLACES = { __proto__: null, resume: ['resume', 'Resume Skill Analysis System'], school: ['phone', 'School Management Application'], garden: ['flower', 'The Digital Garden'], vault: ['lock', 'AES-256 Password Manager'], ayu: ['heart', 'Ayu, part of HMS'], fms: ['coin', 'Finance Management System'], party: ['screen', 'WebRTC Watch-Party'], finance: ['bars', 'Finance Dashboard (BudgetWise)'], server: ['server', 'In-house home server'] };
-  const OTHER = { __proto__: null, jobs: 'atom', experience: 'atom', skills: 'braces', education: 'cap', log: 'helix', timeline: 'helix', flag: 'flag', ctf: 'flag', contact: 'plane', mail: 'plane', work: 'resume', lifeos: 'heart', hms: 'heart', budgetwise: 'bars' };
+  const PLACES = { __proto__: null, resume: ['resume', 'Resume Skill Analysis System'], school: ['phone', 'Education Management System Demo'], garden: ['flower', 'The Digital Garden'], vault: ['lock', 'AES-256 Password Manager'], ayu: ['heart', 'Ayu, part of HMS'], fms: ['coin', 'Finance Management System'], party: ['screen', 'WebRTC Watch-Party'], finance: ['bars', 'FMS Demo'], server: ['server', 'In-house home server'] };
+  const OTHER = { __proto__: null, jobs: 'atom', experience: 'atom', skills: 'braces', education: 'cap', log: 'helix', timeline: 'helix', flag: 'flag', ctf: 'flag', contact: 'plane', mail: 'plane', work: 'resume', lifeos: 'heart', hms: 'heart' };
   const go = n => document.querySelector(`[data-shape=${n}]`).parentElement.scrollIntoView({ behavior: still ? 'auto' : 'smooth' });
   const open = async a => { const n = PLACES[a]?.[0] || OTHER[a]; if (!n) return say(`open: ${a || 'nothing'}: not found. Try ls.`, 'bad'); say(`opening ${a} ...`); await wait(350); go(n); };
   const FLAG = 'ZmxhZ3tyZWFkX3RoZV9zb3VyY2V9';
